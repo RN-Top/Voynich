@@ -47,3 +47,11 @@ The matching herbal pages, diagram words and shared chunks are listed either way
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-12, results** (`analyses/rosette_flower_test.py`, ZL3b at commit 2f45b70).
+
+- 546 diagram words; comparison pool 3,364 words; 128 herbal opening words (one `$I=H` page has
+  no paragraph line, so 128, not 129).
+- **S = 9, expected 18.74, p = 0.998. Not supported.** The diagram words share unusual
+  spellings with herbal opening words *less* often than other astronomical and cosmological
+  words do.
