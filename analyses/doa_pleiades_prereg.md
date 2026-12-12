@@ -44,3 +44,10 @@ star labels on f68r1 and f68r2 (not f68r3), which this test does not use.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-12, results** (`analyses/doa_pleiades_test.py`, ZL3b at commit 2f45b70).
+
+- **Primary: S = 4, expected 6.20, p = 0.92. Not supported.** The doa pages share fewer other
+  unusual spellings with f68r3 than random length-matched herbal pages do.
+- Secondary: 2 chunks shared by all three pages (expected 0.60, p = 0.11), both single-letter
+  words (`s`, `y`); no verdict.
