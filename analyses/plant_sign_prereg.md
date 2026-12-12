@@ -79,3 +79,22 @@ All qualifying pages, their sources, the matched words and the shared chunks are
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-12, results** (script `analyses/plant_sign_test.py`, run on ZL3b at commit 2f45b70).
+
+- 19 qualifying (page, sign) pairs on 17 herbal pages, so the test qualifies for a verdict.
+- **Primary (opening word): T = 0 of 19, expected 0.11, p = 1.0. Not supported.**
+- Secondary (whole first line): 1 of 19, expected 2.12, p = 0.91.
+- Sensitivity was low: only 16 of 129 herbal opening words share any unusual chunk with any zodiac
+  label, so even a real link would rarely show up this way. None of the 17 qualifying pages is
+  among those 16.
+
+Notes on how the rules were applied, decided before scoring:
+- `# Plant ID:` notes that continue onto following comment lines were read together, stopping at
+  `# Ref`, `# Same`, a blank `#` line, or a line describing the page layout.
+- Sources 2 and 3 could not be downloaded from this environment; their entries were obtained by
+  asking a web-reading tool for every row naming a listed plant, and are written into the script.
+  A missed row is possible.
+- f26r qualified for Scorpio from the note "Flower like artemisium absinth / wermuth but leaves are
+  not", which arguably rejects Artemisia. Removing it does not change the result.
+- f7v ("Polygonum persicarum") was not counted for Taurus: it names *Persicaria*, not bistort.
