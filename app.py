@@ -53,6 +53,11 @@ with tab1:
         "*opocphor* (f68r2). This is the strongest link so far between the "
         "text and the pictures."
     )
+    st.write(
+        "Published as a preprint: [Voynich herbal pages share rare spellings "
+        "with star labels](https://doi.org/10.5281/zenodo.25142669) "
+        "(Zenodo, 2026)."
+    )
     st.markdown("### The text has real structure")
     st.write(
         "- Word order carries information; shuffling it weakens the patterns.\n"
@@ -148,6 +153,7 @@ with tab5:
         "- Transliteration: ZL3b by René Zandbergen and Gabriel Landini "
         "(voynich.nu)\n"
         "- Images: Yale Beinecke Library, MS 408\n"
+        "- Preprint: https://doi.org/10.5281/zenodo.25142669\n"
         "- Code, tests and results: https://github.com/RN-Top/Voynich"
     )
 

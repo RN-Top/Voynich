@@ -9,6 +9,9 @@ Independent review: Juan Gabriel Molina
 **Status:** open investigation. **No decipherment is claimed.** No proposed reading has yet passed a
 test on pages it was not built from.
 
+**Preprint:** Toppe, E. R. (2026). *Voynich herbal pages share rare spellings with star labels* (Version 1.0).
+Zenodo. [doi.org/10.5281/zenodo.25142669](https://doi.org/10.5281/zenodo.25142669)
+
 **Reviewing this work?** Start at [FOR_REVIEWERS.md](FOR_REVIEWERS.md): each result with its
 pre-registration, its report and the one command that reruns it.
 
@@ -18,7 +21,8 @@ pre-registration, its report and the one command that reruns it.
 
 1. **Plant pages are linked to star labels.** The opening words of the herbal pages share rare
    spellings with the star labels on f67r2 and f68r1–3: **14 of 128 against 4.5 expected
-   (p = 0.0001)**. Pre-registered, rerun on the integrated file, and it survives Holm correction.
+   (p = 0.0001)**. Pre-registered, rerun on the integrated file, and it survives Holm correction. Published as a
+   [preprint](https://doi.org/10.5281/zenodo.25142669).
    Examples: *koaiin* (f3v) ~ *okoaly* (f68r1), *pocheody* (f16r) ~ *opocphor* (f68r2).
 2. **The text has real structure.** Word order carries information; a word's ending predicts how
    the next word begins; -m / -am words sit at line ends far more than chance; pages on the same
