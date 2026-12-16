@@ -30,3 +30,16 @@ raced.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/verbose_replication_test.py`; report `output/verbose_replication_report.md`).
+- Threshold 2.38. New Czech texts within it: **0 of 5** (Old Czech: Prague Bible 3.11, Lupáč 3.18, BJ 441 IV
+  3.36; modern CAC 4.39, CLTT 4.61). **Czech does not replicate.** The round-1 Czech text itself, with the
+  direction reversed, is now outside too (2.59).
+- Fresh languages within it: 1 of 15 — Romanian, at 1.62, nearest of all 239 candidates. **Czech-specific: no.**
+- Important: Romanian's **no-language control is also inside the threshold (2.21)**, and the Catalan and Spanish
+  controls rank 4th and 5th overall. So this cipher family can make text that sits close to the Voynich's
+  fingerprint from random letters alone. The closeness comes mostly from the cipher (the Voynich's own sign
+  groups placed by position) plus the letter frequencies fed into it, not from any particular language.
+- Conclusion: the round-1 "Czech" pass was not a Czech signal. What survives is narrower: a positional verbose
+  system built from the Voynich's own sign groups reproduces much of its fingerprint, with or without a language
+  underneath; this fingerprint test therefore cannot tell which language, if any, is inside.
