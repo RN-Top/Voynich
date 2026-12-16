@@ -24,3 +24,23 @@ second list, the Fifteen Stars herbs (Agrippa). A page whose plant is on neither
 With 7 planets + 12 signs, three random listed plants all sharing one body is unlikely (roughly 1 in 30 or less),
 so one hit would be worth following; a miss with many "can't tell" means the names are the bottleneck, not that
 the idea is wrong.
+
+---
+Amendments (dated, below this line only):
+
+**2026-12-16, results.** Plants named by Claude from the drawings only (PDF of the Yale scans supplied by the
+project author), before looking at the earlier proposals, then checked against the frozen list.
+
+| Page | Group | Name from the drawing | Confidence | On frozen list / Fifteen Stars? |
+|---|---|---|---|---|
+| f3v | koa | unknown (blue hooded flower head, segmented root) | Can't tell | — |
+| f6v | koa | castor oil plant, *Ricinus* (palmate leaves, spiny capsules) | Likely | no / no |
+| f13v | koa | unknown (scaly leaf clusters, blue tubular flowers) | Can't tell | — |
+| f16r | poc | hemp, *Cannabis* (palmate toothed leaves, flower spikes) | Likely | no / no |
+| f19v | poc | unknown (two tiers of needle leaves, blue bells, red root) | Can't tell | — |
+| f27v | poc | a daisy-type flower, too generic to name | Guess | — |
+
+**koa: Miss. poc: Miss.** Each group has one Likely name (castor, hemp), and neither plant is on either list;
+the other four pages could not be named. As stated in advance, this means the plant names are the bottleneck;
+it does not test the star idea fairly either way. The two Likely names agree with earlier proposals
+(castor: Petersen, E. Voynich; cannabis: Petersen, Sherwood).
