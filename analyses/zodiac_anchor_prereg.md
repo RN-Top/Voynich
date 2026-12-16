@@ -35,3 +35,9 @@ vocabulary, which fits sign names but does not prove them.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/zodiac_anchor_test.py`; report `output/zodiac_anchor_report.md`).
+1,314 zodiac words, 775 types. S = 1 vs 1.4 by chance, p = 0.77. **Not supported.** The single word is
+*okeodaly*, twice on Taurus (f71v/f72r1) and nowhere else. No sign has a recurring word of its own, so no sign
+or month name shows up as a repeated, page-specific word. (A name written once per page, like the Roman-alphabet
+month names, would not be caught by this test.)
