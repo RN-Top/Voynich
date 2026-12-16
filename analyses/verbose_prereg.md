@@ -46,3 +46,24 @@ separate what the cipher contributes from what the language contributes.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/verbose_test.py`; report `output/verbose_report.md`). 237 candidates.
+- Chosen on half A: cipher C (positional verbose after vowels dropped) on **modern Czech**, 2.54, rank 1 of 237.
+- Half B: 2.43, rank 1, **within the threshold (2.51)**; its no-language control is 5.76.
+  **By the pre-registered rule: SUPPORTED.** This is the first candidate in any round to fall inside the
+  threshold.
+- Second: the same cipher on Ancient Greek, 3.12 (outside). Cipher C beat ciphers A and B for every language.
+- Cautions, stated here so they travel with the result:
+  1. It passes narrowly (A 2.54 is just above the threshold; B 2.43 just below).
+  2. The two Voynich halves are very alike (0.15 apart), so half B is a weak independent check.
+  3. The sign groups come from the Voynich itself, so part of the resemblance is built in; the controls show
+     the language adds a lot (5.76 → 2.43), but not which language: only one Czech text (modern fiction,
+     diacritics stripped) was tried, and ten languages were compared, so one winning is expected to happen
+     somewhere.
+  4. Still unmatched: word-length spread (2.47 vs 1.62), sign predictability (2.56 vs 2.2), same-word repeats
+     (0.5% vs 0.9%).
+- What it does support: "a language with vowels dropped, spelled with the Voynich's own sign groups placed by
+  position in the word" is the first kind of system tested that comes this close. It does **not** show the
+  Voynich is Czech, and it decodes nothing.
+- Needed next, pre-registered: other Czech texts (especially Old Czech), a fresh set of languages, and the
+  cipher's groups built from half B and judged on half A.
