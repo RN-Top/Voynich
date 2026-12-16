@@ -17,3 +17,16 @@ depends on the whole library, it is recomputed over the larger library; the roun
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/fingerprint2_test.py`; report `output/fingerprint2_report.md`). 157 candidates.
+- Nearest to half A: Ancient Greek with vowels dropped, 3.54; also nearest to half B (3.45). **Confirmed: yes.
+  Close match: no** — threshold 2.18 (recomputed; round 1 was 2.21). Nothing in the library is a match.
+- Next nearest: modern Hebrew written as syllables (3.60), Czech with vowels dropped (3.66), Arabic with
+  letters sorted (3.92). The top 10 are mostly abbreviated or consonant-skeleton forms; no single language
+  stands out.
+- Nearest plain language: modern Czech, 4.62, then Italian 4.76 and Arabic 4.79. All plain languages are
+  4.6–5.7 away. Adding Hebrew, Arabic, German, Czech, Greek, Coptic, Old French and Old East Slavic did not
+  produce a match.
+- Still unmatched by anything: sign predictability (Voynich h2 2.2; plain languages 3.1–3.65; only the verbose
+  ciphers go lower, and they are far off on other features) and same-word repeats (0.9%; highest in the
+  library 0.75%).
