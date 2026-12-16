@@ -31,3 +31,16 @@ points removed, Hebrew maqaf split. Licences are those of each treebank (mostly 
 | old_east_slavic_torot.txt | UD_Old_East_Slavic-TOROT | Old East Slavic (incl. Afanasy Nikitin) |
 | coptic_scriptorium.txt | UD_Coptic-Scriptorium | Sahidic Coptic |
 | ancient_greek_proiel.txt | UD_Ancient_Greek-PROIEL | Herodotus, New Testament Greek |
+
+## Added 2026-12-16 (fingerprint round 3, pharmacy texts)
+
+From PerseusDL/canonical-latinLit (github), notes and headers removed, lowercased, j→i, v/w→u, first 30,000 words.
+
+| File | Text |
+|---|---|
+| latin_celsus_pharmacy_5_6.txt | Celsus, *De medicina* books 5–6: compound medicines, ingredient lists with weights (phi0836.phi002.perseus-lat4) |
+| latin_pliny_remedies_20_27.txt | Pliny the Elder, *Natural History* books 20–27: remedies from plants (phi0978.phi001.perseus-lat2) |
+| latin_apicius_recipes.txt | Apicius, *De re coquinaria*: recipes, all 15,905 words (phi2003.phi001.perseus-lat1) |
+
+No digital text of the *Antidotarium Nicolai* could be reached from this workspace; Celsus 5–6 is the closest
+available Latin pharmacy text.
