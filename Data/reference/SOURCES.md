@@ -44,3 +44,16 @@ From PerseusDL/canonical-latinLit (github), notes and headers removed, lowercase
 
 No digital text of the *Antidotarium Nicolai* could be reached from this workspace; Celsus 5–6 is the closest
 available Latin pharmacy text.
+
+## Added 2026-12-16 (verbose cipher replication)
+
+**Old Czech** (manual line transcriptions, PAGE XML, github.com/HTR-School-Vienna, CC BY-SA 4.0); line-end
+breaks marked ¬ joined, long s (ſ) written s, lowercased, diacritics removed, first 30,000 words:
+- czech_old_1440_lupac_nt.txt — New Testament of Martin Lupáč, 1440 (2023--medieval-czech)
+- czech_old_1488_prague_bible.txt — Prague Bible, printed 1488 (2024--medieval-czech)
+- czech_old_bj441iv.txt — Kraków, Biblioteka Jagiellońska Rkp. 441 IV (2025--medieval-czech)
+
+**Universal Dependencies** (as before, first 30,000 words of `# text` lines; Czech CLTT has 12,015):
+czech_cac, czech_cltt_legal, slovak_snk, polish_pdb, croatian_set, slovenian_ssj, spanish_ancora,
+portuguese_bosque, dutch_alpino, finnish_tdt, latvian_lvtb, catalan_ancora, english_ewt, romanian_rrt,
+hungarian_szeged, turkish_imst, lithuanian_alksnis.
