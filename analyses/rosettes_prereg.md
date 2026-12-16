@@ -38,3 +38,10 @@ listed either way, as description only.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/rosettes_test.py`; report `output/rosettes_report.md`). 116 herbal opening
+words; 157 Rosettes label words; 956 comparison label words. S = 11 vs 6.9 expected, p = 0.052.
+**Not supported** (threshold p < 0.01). For scale: with 157 words (vs 86 star labels) the Rosettes page gets
+about 7 matches by chance alone; it lands a little above that, while the star labels stand at 13 vs 4.4
+(p = 0.0002) under the same method. Several of the 11 matches rest on common-looking short chunks
+(`ny$`, `oo$`, `dey`), and 2 of them share the same Rosettes word (`opdady`).
