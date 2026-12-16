@@ -45,3 +45,15 @@ This points toward a family of systems. It decodes nothing.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/fingerprint_test.py`; report `output/fingerprint_report.md`). 47 candidates.
+- Nearest to half A: plain Italian (Dante), 3.93. Confirmed on half B (nearest there is Dante truncated, with
+  plain Dante tied at 3.87). **Confirmed: yes. Close match: no** — the match threshold is 2.21, and every
+  candidate is 3.9 or farther. The two Voynich halves are 0.15 apart, so the text is very consistent with itself.
+- The top of the ranking is a near-tie (3.93–4.00): plain Italian, truncated Italian, Latin with vowels
+  dropped, Latin with letters sorted. No single family stands out.
+- What sets the Voynich apart from everything tested: its signs are far more predictable (h2 2.2, every
+  candidate 2.45 or higher); the same word repeats next to itself about ten times as often (0.9% vs 0.1% at
+  most); next-door words one sign apart are about twice as common (4.2% vs 2.4% at most); and word endings
+  are much less varied (last-sign entropy 2.5 vs 2.6–3.6).
+- Limits: only Latin and Italian were available as base languages, and abbreviation was simulated simply.
