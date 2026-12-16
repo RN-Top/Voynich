@@ -42,3 +42,12 @@ reported, whatever it is.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/key_tests.py`; report `output/key_tests_report.md`). None works.
+- Test 1, table: 11 pairs at the best shift vs 11.9 by chance; p = 0.85 (Holm 0.93).
+- Test 2, alphabet order: 29.5% of decodable tokens become Latin words vs 25.4% for shuffled rings;
+  p = 0.31 (Holm 0.93). The best reading happens to be the ring as written (o = a, l = b, d = c …), but its
+  "Latin" is short fragments like *ab*, *ad*, *cab*, which shuffled rings produce about as often.
+- Test 3, nomenclator: 0.80% of ring-sign uses stand alone vs 0.92% for random signs; p = 0.35 (Holm 0.93).
+  The four signs found only on this sheet (@169–@172) never occur in paragraph text at all, so they cannot be
+  word-signs used in the book's text.
