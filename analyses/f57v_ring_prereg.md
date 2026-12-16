@@ -34,3 +34,13 @@ its signs belong to the book's ordinary writing.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/f57v_ring_test.py`; report `output/f57v_ring_report.md`). The ring is 72
+signs, 18 distinct. **Mixed.**
+- 12 of 18 are ordinary signs of the main text (o, l, d, r, k, t, y, c, p, m, f and the rarer x).
+- 5 occur nowhere else in the book apart from f66r: @169, @170, @171, @172 and the variant reading I.
+  @169 and @172 do appear once each on f66r, in its column of single signs; f66r is the other half of the
+  same bifolium as f57v.
+- One more, v, is in the ring 8 times but only once in the rest of the book (f3r, "vor").
+So two thirds of the ring is the book's ordinary alphabet, and one third is signs found only on this sheet.
+That is not the "own sign set" outcome; it fits a partial sign list, but cannot show the ring is a key.
