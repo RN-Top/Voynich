@@ -26,3 +26,13 @@ scribal-abbreviation method, keeping everything else the same.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-16, results** (`analyses/fingerprint3_test.py`; report `output/fingerprint3_report.md`). 197 candidates.
+- Nearest overall is still Ancient Greek with vowels dropped (3.43; half B 3.35). Threshold 2.52.
+  **Pharmacy closer: no. Match: no.**
+- Nearest pharmacy/recipe candidate: Apicius with vowels dropped, rank 18 (4.45). Celsus 5–6 (the real
+  compound-medicine text) does no better: best rank 28 (letters sorted, 4.58); plain Celsus is rank 68.
+- Scribal abbreviation moved texts *away* from the Voynich (Celsus 5.03 plain → 5.65 abbreviated).
+- Descriptive only: among plain texts, Apicius (recipes) is the nearest Latin text and second overall after
+  modern Czech; the gap is small (4.57 vs Italian 4.69 in the full report's scaling).
+- Limit: no *Antidotarium Nicolai* text was reachable; Celsus 5–6 stands in for Latin pharmacy text.
