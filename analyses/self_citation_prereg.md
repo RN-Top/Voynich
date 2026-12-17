@@ -33,3 +33,13 @@ one sign (change, insert or delete), not identical. Far pairs: 200,000 random pa
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/self_citation_test.py`; report `output/self_citation_report.md`).
+- Plain languages R 0.88–1.58; self-citation generator 2.51–3.20.
+- **Currier A R = 1.40 → LANGUAGE-LIKE. Currier B R = 1.35 → LANGUAGE-LIKE.** Near-copies do cluster (40% and 35%
+  more often close by than far apart), but no more than in real languages. The nearest languages are the ones that
+  build words from many endings: Turkish 1.58, Latvian 1.38, Biblical Hebrew 1.31, Finnish 1.29.
+- Exact repeats: A 1.47, B 1.72, inside the language range (0.77–2.44); the generator gives 11.7–19.3.
+- Limits: the generator is a simple version of the idea (copy one of the last 100 words, change one sign 60% of the
+  time); a slower, wider-ranging copier would cluster less and could not be ruled out this way. The verbose 2-sign
+  cipher scores 0 by construction (any letter change alters two signs), so this measure says nothing about it.
