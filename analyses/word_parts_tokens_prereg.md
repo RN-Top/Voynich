@@ -33,3 +33,16 @@ cipher of `verbose_prereg.md`, and the self-citation generator.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/word_parts_tokens_test.py`; report `output/word_parts_tokens_report.md`).
+**NOT CONFIRMED.** Generator highest 0.010; plain languages 0.118 (Latvian) to 0.306 (Apicius).
+- Currier A 0.135 and herbal 0.131: **inside the range of real languages** (above Latvian, Slovenian, Finnish,
+  modern Hebrew, Slovak, Lithuanian).
+- Currier B 0.092 and non-herbal 0.089: in between (below every language, far above the table generator).
+- So "in between" holds only for the Currier B / non-herbal part of the book. All four parts are far above the
+  random-table generator (0.010), so the word parts are dependent everywhere: **no part of the book behaves like
+  words drawn from a table of independent parts.**
+- The two dialects differ clearly (A 0.135 vs B 0.092).
+- Descriptive: the systems that land near B are Latin/Italian through a verbose 2-sign cipher (0.085, 0.105) and
+  the self-citation generator (0.106); Latin with letters sorted 0.117. This measure therefore cannot tell a
+  verbose cipher from self-citation.
