@@ -40,3 +40,14 @@ text runs on.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/page_order_test.py`; report `output/page_order_report.md`). 224 pages; 90
+same-leaf and 61 next-leaf pairs inside one section/dialect/scribe.
+- 1 Same leaf: 0.422 vs 0.348 shuffled; p = 0.0001 (Holm 0.0002). **Supported.**
+- 2 Next leaf: 0.392 vs 0.359 shuffled; p = 0.0012 (Holm 0.0012). **Supported.**
+- Reading (as set out above): neighbouring pages share vocabulary, and this carries across leaves in today's order,
+  at about half the strength it has within a leaf (+0.033 vs +0.074). That fits text written in sequence with some
+  leaves out of place, or leaves written in batches; it does not by itself show which.
+- Weakest next-leaf junctions (candidates for moved leaves), similarity vs group mean: f24v→f25r 0.035 vs 0.281;
+  f67v1→f68r1 0.043 vs 0.132; f52v→f53r 0.106 vs 0.281; f70v1→f71r 0.149 vs 0.239; f27v→f28r 0.171 vs 0.281.
+  Descriptive only; checking them against physical evidence (quire structure, ink offsets) is the next step.
