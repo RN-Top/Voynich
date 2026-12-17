@@ -41,3 +41,11 @@ p-values Holm-corrected for 2 tests; a test passes if corrected p < 0.01.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, run invalid (measurement failure).** The pre-registered paint rule (saturation ≥ 0.30) did not
+separate paint from parchment in these scans: parchment and tan roots have saturation ≈ 0.25–0.27 and hue ≈ 32°,
+and the green leaves have saturation ≈ 0.25, so "painted" pixels were mostly parchment and green leaves read as
+about 0% green (f3v: 1% green). The run's numbers (test 1 p = 0.12; test 2 p = 0.014, Holm 0.028; neither
+passes) are kept in `output/colour_report.md` but are **not a valid test** of the idea. The question is taken up
+again, with a measurement that is checked on sample pages before any text is involved, in
+`image_text_open_prereg.md`.
