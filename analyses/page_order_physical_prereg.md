@@ -29,3 +29,15 @@ Few seams fall in the first two classes, so the tests have little power; the exc
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/page_order_physical_test.py`; report `output/page_order_physical_report.md`).
+Seams: 5 quire boundaries, 7 centre folds, 49 other inside quires. Mean excess: boundary −0.063, centre +0.091,
+inside +0.036 — the order predicted, but:
+- 1 Boundaries weaker: p = 0.021 (Holm 0.041). **Not supported** (misses 0.01).
+- 2 Centre folds stronger: p = 0.10. **Not supported.**
+Descriptive, as leads only:
+- The weakest seam in the book, f24v → f25r, **is a quire boundary** (C/D).
+- Exception: f52v → f53r is the **centre fold of quire G** yet the second-weakest seam. A centre fold is one sheet and
+  should be original, so either the text does not run on there, or the sheets of quire G are not in their original
+  nesting. Worth checking against codicological studies of quire G.
+- Strongest seams are mostly centre folds and early herbal quires (A–E).
