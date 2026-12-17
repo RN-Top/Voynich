@@ -36,3 +36,19 @@ The full ranking is reported.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/word_parts_test.py`; report `output/word_parts_report.md`).
+- Voynich half A −0.021, half B −0.021. Plain languages −0.005 to 0.030. Voynich-parts table generator: 20 runs
+  from −0.0099 to −0.0012. **By the rule as written: TABLE-LIKE** (both halves at or below the generator's highest).
+- **But the rule misfires here, and this is stated plainly:** the Voynich is not *inside* the generator's range, it
+  is far *below* it (−0.021 vs −0.010 at lowest). At the level of distinct words, Voynich beginnings and endings
+  *avoid* each other more than independently drawn parts would. Independent parts cannot do that, so the honest
+  reading is **not table-like**: the parts are dependent, in an avoiding way the rule did not foresee.
+- The measure itself is weak at the level of distinct words: every text sits near zero (picking distinct words
+  flattens the counts), so small inventories like the Voynich's are pushed down.
+
+**Exploratory, not pre-registered (run after seeing the above):** the same measure on word *tokens* (8,000 tokens of
+4+ signs, 5 samples): Voynich 0.10 on both halves; Voynich-parts generator 0.008; Latin Bede 0.16, Italian 0.22,
+Old Czech 0.20, German 0.20, Biblical Hebrew 0.25, Celsus 0.23. On this view the Voynich's parts clearly depend on
+each other, at about half the strength of the languages checked: **in between**. This needs its own
+pre-registered test before it counts.
