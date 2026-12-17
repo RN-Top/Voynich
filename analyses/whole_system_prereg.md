@@ -32,3 +32,14 @@ among pages of the same section, dialect and scribe**. A pass means pictures and
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/whole_system_test.py`; report `output/whole_system_report.md`).
+175 pages in 16 section/dialect/scribe strata; 119 herbal pages; 329 words tested for colour.
+- Test 1 (features): r = +0.079 vs −0.010 by chance; p = 0.027, Holm 0.053. Not supported.
+- Test 2 (vocabulary): r = +0.084 vs −0.009; p = 0.0038, **Holm 0.011 — misses the 0.01 bar by a hair.**
+  Not supported by the rule. Both whole-book tests lean the same way: within the same section, dialect and
+  scribe, pages that look more alike tend to use more alike words, weakly.
+- Test 3 (colour words): 11 word–colour pairs at p < 0.01 vs 13.3 by chance; p = 0.71. **No colour words.**
+  The 11 are what chance produces and are listed in the report only as description.
+- Worth a fresh, pre-registered check: test 2 on new measurements (e.g. a different picture description), not a
+  rerun of this one.
