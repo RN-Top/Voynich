@@ -46,3 +46,11 @@ link**; one that does not is a **scribe/dialect effect** (real, but already know
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/image_text_open_test.py`; report `output/image_text_open_report.md`).
+119 herbal pages (60 discovery, 59 confirmation). **None of the 10 strongest links is confirmed** (Holm p < 0.01).
+- Closest: left–right imbalance of the painting vs share of words ending in -dy: r = −0.31 on discovery,
+  −0.36 on confirmation, p = 0.0027, Holm 0.027 (misses). Four of the top ten involve left–right imbalance.
+  -dy endings are much more common in Currier B, so this may be a dialect/scribe effect; untested because it
+  did not pass.
+- Colour itself (red, green, blue shares) showed no link that held up on the second half.
