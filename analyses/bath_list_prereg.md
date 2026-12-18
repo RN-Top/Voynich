@@ -30,3 +30,9 @@ bath entries' median length.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/bath_list_test.py`; report `output/bath_list_report.md`).
+- Bath entries repeat words *more* than chance: 1,695 within-entry repeats vs 1,409 shuffled (ratio 1.20), p = 0.0001
+  for "more". **The ingredient-list idea is not supported.**
+- For scale: herbal 1.55, recipe pages 1.48, Apicius (real recipes, same entry size) 1.34. The bath text clusters its
+  words a little *less* than the other sections and than real recipes, but still more than a list would.
