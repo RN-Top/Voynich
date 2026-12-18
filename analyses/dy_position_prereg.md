@@ -28,3 +28,8 @@ idea.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, correction before running.** On the star-paragraph pages ZL3b marks paragraph *ends* with `<$>` (285 on
+f103r–f116r) and paragraph-start loci (`@P`, `*P`) only 13 times. So an entry = the words from one `<$>` (or the
+start of a page) to the next `<$>`. The section is all pages with `$I=S` (25 pages, including f58r/f58v). Nothing
+else changes.
