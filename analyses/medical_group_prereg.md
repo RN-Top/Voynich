@@ -27,3 +27,11 @@ the most extreme one (every medical text nearer than every non-medical text, p =
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/medical_group_test.py`; report `output/medical_group_report.md`).
+- Medical group slightly nearer on average (non-medical minus medical = +0.25), exact p = 0.20. **Not supported.**
+- Two medical texts are nearer than every non-medical one (*Secreta secretorum* 4.34, *Quinte Essence* 4.98), but the
+  cookery books (5.26) and Arderne (5.27) sit among the non-medical texts (5.07–5.37).
+- Lanfrank (3.40) stays far nearer than any of the eight new texts, medical or not: it is one book that stands out,
+  not medical writing as a class. What makes Lanfrank's copy different is not settled; the edition's spelling and
+  abbreviation conventions are one possibility.
