@@ -30,3 +30,10 @@ in places; the test can still pick up runs inside quires.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-18, results** (`analyses/alphabetical_test.py`; report `output/alphabetical_report.md`). 116 herbal pages.
+- Same first sign on neighbouring pages: 35 vs 32.4 shuffled, p = 0.30. After removing a leading gallows: 21 vs 22.8,
+  p = 0.72. **Not supported.** No alphabetical runs, either in the first sign or the sign after the gallows.
+- The first sign is mostly a gallows (p 53, k 22, t 22, f 8 of 116), the script's paragraph-start habit; after it
+  come o, ch and sh. The herbal is not ordered like the A-to-Z herbals of the Padua tradition — at least not in
+  today's page order and not by the first letters of these words.
