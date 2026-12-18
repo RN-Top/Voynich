@@ -84,3 +84,12 @@ medical/practical — me_med_arderne_fistula (John Arderne, treatises on fistula
 (*Two Fifteenth-Century Cookery Books*, Harley 279 and 4016); non-medical prose — me_non_brut_chronicle (*The Brut*),
 me_non_gesta_romanorum, me_non_wyclif_sermons (Wyclif, sermons), me_non_alphabet_of_tales (*An Alphabet of Tales*);
 also me_astro_chaucer_astrolabe (Chaucer, *Treatise on the Astrolabe*).
+
+## Added 2026-12-18 (medical vs non-medical Greek)
+
+From github.com/PerseusDL/canonical-greekLit (perseus-grc2 editions; notes and headers removed; accents removed;
+Greek-letter words only), first 30,000 words each. Medical: grc_med_galen (Galen, *On the Natural Faculties*,
+tlg0057.tlg010), grc_med_hippocrates (Hippocrates, *On Joints*, tlg0627.tlg010), grc_med_hippocrates_b (Hippocrates,
+*Epidemics*, tlg0627.tlg006), grc_med_aretaeus (Aretaeus, *Causes and Signs of Chronic Diseases*, tlg0719.tlg002).
+Non-medical: grc_non_thucydides (tlg0003.tlg001), grc_non_xenophon (tlg0032.tlg007), grc_non_plato (tlg0059.tlg034),
+grc_non_plutarch (tlg0007.tlg112).
