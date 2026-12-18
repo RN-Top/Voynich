@@ -23,3 +23,15 @@ back-to-back near-repeats (35.2 per 1,000). Otherwise real charms do not echo th
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/english_test.py`; report `output/english_report.md`).
+- Test 1: **no match** (threshold 2.01; nearest 3.13). But Middle English **Lanfrank's surgery (c. 1400)** takes ranks
+  1, 2 and 3 of 179 (letters sorted 3.13, plain 3.32, truncated 3.35). Plain Lanfrank is the nearest *plain* language
+  in any round so far (next: Czech 4.50, Italian 4.57). Mandeville, also Middle English, is far off (plain 4.90, rank
+  58), so it is not "English" that comes close but this medical text. Measured after the run, descriptively: Lanfrank
+  is closer mainly because it repeats words and near-variants more than other texts (exact repeats 0.5%, near
+  repeats 1.5%, against 0.1% and 0.9% for Mandeville); its letter predictability is still far from the Voynich's
+  (h2 3.22 vs 2.21).
+- Test 2: Old English charms: back-to-back repeats 2.6 per 1,000 (Voynich bath 11.8), near-repeats 11.1 per 1,000
+  (Voynich 35.2), within-line clustering 2.87× (Voynich 1.58×). **Charm-like echoes: no.** Real charms cluster words
+  inside lines strongly, but do not echo neighbouring words the way the Voynich does.
