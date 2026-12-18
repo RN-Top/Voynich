@@ -32,3 +32,11 @@ fixed phrases, so the herbal count shows what "normal" looks like for this scrip
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/bath_open_test.py`; report `output/bath_open_report.md`).
+- **Bath: 0 of 20 phrases confirmed.** The strongest, *qokal dar*, appeared 3 times on discovery pages and 3 on
+  confirmation pages (0.35 expected), p = 0.005, but Holm 0.11. No fixed phrase repeats across the bath pages.
+- Herbal, for scale: 2 of 20 confirmed, *s aiin* and *or aiin*. Both are most likely word-break questions in the
+  transcription (whether *saiin*, *oraiin* are one word or two), not phrases.
+- So the bath text has no repeated two-word formula, and neither, really, does the herbal text: Voynich words combine
+  far more loosely with their neighbours than words do in a phrase-building language.
