@@ -57,3 +57,12 @@ breaks marked ¬ joined, long s (ſ) written s, lowercased, diacritics removed, 
 czech_cac, czech_cltt_legal, slovak_snk, polish_pdb, croatian_set, slovenian_ssj, spanish_ancora,
 portuguese_bosque, dutch_alpino, finnish_tdt, latvian_lvtb, catalan_ancora, english_ewt, romanian_rrt,
 hungarian_szeged, turkish_imst, lithuanian_alksnis.
+
+## Added 2026-12-17 (chant comparison)
+
+From the Latin Library mirror at github.com/cltk/lat_text_latin_library (lowercased, j→i, v/w→u, letters only):
+- latin_psalms_vulgate.txt — Vulgate Psalms (bible/psalms.txt), first 30,000 words
+- latin_hymns.txt — Latin hymns and carols (hymni.txt), *Dies irae* (diesirae.txt) and Ambrose's hymns
+  (ambrose/hymns.txt), all of it (about 2,900 words)
+No collection of medieval healing charms was reachable from this workspace; psalms and hymns stand in as
+sung/recited texts.
