@@ -25,3 +25,12 @@ recipe text written word for word.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/recipe_phrases_test.py`; report `output/recipe_phrases_report.md`).
+- Real recipes: **Apicius 17 of 20** phrases confirmed (*haec omnia*, *dum coquitur*, *quod satis*, *uuam passam* …);
+  **Celsus 5–6, 11 of 20**. The method finds recipe phrases easily.
+- **Voynich recipe pages: 3 of 20**, and all three pair a one-letter "word" with a common ending: *r aiin*, *o l*,
+  *s aiin* — most likely places where the transcription splits one word (*raiin*, *ol*, *saiin*) in two, not phrases.
+- So the Voynich recipe pages do not repeat phrases the way written-out recipes do. If they are recipes, they are not
+  spelled out word for word; something (abbreviation, a code per word, or a different kind of text) removes the
+  repeated phrasing.
