@@ -28,3 +28,14 @@ pass would point toward recited text in general, not charms in particular.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/chant_test.py`; report `output/chant_report.md`).
+**Not supported by the rule**, narrowly:
+- Measure 1, back-to-back repeats: bath **11.8 per 1,000** pairs — far above written Latin (Bede 0.1, Apicius 0.6,
+  Celsus 0.1) and between the recited texts (Psalms 2.4, hymns 16.8). This part fits recited text.
+- Measure 2, within-line clustering: bath 1.58× chance — above Psalms (1.36) but **below Celsus 5–6 (1.85)**, whose
+  ingredient lists cluster words inside lines. This is what fails the rule.
+- Measure 3 (not part of the rule): back-to-back near-repeats, words one letter apart side by side: bath 35.2 per
+  1,000, herbal 41.3, recipe pages 33.1 — against 2.0–9.4 for **every** Latin text, recited or written. This is the
+  most distinctive feature, and neither chants nor prose show it.
+- Limit: no collection of medieval healing charms was available; psalms and hymns stand in for recited text.
