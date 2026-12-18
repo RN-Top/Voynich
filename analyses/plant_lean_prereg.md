@@ -36,3 +36,12 @@ planned test of the hour reading would follow.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/plant_lean_test.py`; report `output/plant_lean_report.md`).
+- Coding (blind to text): 112 of 119 herbal plants are drawn upright; only 4 lean visibly (f17v and f56v left, f42r
+  and f87r right); 3 can't tell. **The herbal artist almost always drew plants upright**, so lean carries very
+  little that could encode anything.
+- 1 Fewer -dy on leaning plants: 0.045 vs 0.113 upright, p = 0.21 (Holm 0.23). Not supported.
+- 2 Left vs right: p = 0.11 (Holm 0.23). Not supported.
+- With 4 leaning pages, both tests have almost no power. The earlier "lopsided" lead came from where the paint sits
+  on the page (layout, roots, leaves), not from leaning plants.
