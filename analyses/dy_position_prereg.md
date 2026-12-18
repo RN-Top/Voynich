@@ -33,3 +33,11 @@ Amendments (dated, below this line only):
 f103r–f116r) and paragraph-start loci (`@P`, `*P`) only 13 times. So an entry = the words from one `<$>` (or the
 start of a page) to the next `<$>`. The section is all pages with `$I=S` (25 pages, including f58r/f58v). Nothing
 else changes.
+
+**2026-12-17, results** (`analyses/dy_position_test.py`; report `output/dy_position_report.md`).
+- 1 Line position: **supported** (chi-square 62.7 vs 2.2 shuffled; p ≤ 0.001, the smallest 1,000 shuffles can give;
+  Holm 0.002). -dy words avoid the first word of a line (0.77 of the shuffled expectation), are slightly rarer second
+  and last (0.94, 0.91), and slightly commoner in mid-line (1.06). As stated in advance, this shows -dy follows the
+  script's known line-position rules; it does not show a measure.
+- 2 Recipe entries: -dy share in the first 3 words 0.196 vs 0.187 in the rest; p = 0.75. **Not supported:** -dy has
+  no fixed place in a recipe entry.
