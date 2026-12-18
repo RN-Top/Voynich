@@ -75,3 +75,12 @@ sung/recited texts.
 - middleenglish_mandeville_travels.txt — *Mandeville's Travels*, Egerton version (Middle English), first 30,000 words;
   both from github.com/cltk/middle_english_text_cmepv (Corpus of Middle English Prose and Verse).
 Lowercased, diacritics removed; þ, ð, æ, ȝ kept as letters.
+
+## Added 2026-12-17 (medical vs non-medical Middle English)
+
+From github.com/cltk/middle_english_text_cmepv (cltk_json), first 30,000 words each (lowercased, diacritics removed):
+medical/practical — me_med_arderne_fistula (John Arderne, treatises on fistula, c. 1376), me_med_quinte_essence
+(*The Book of Quinte Essence*, c. 1460), me_med_secreta_secretorum (*Secreta secretorum*), me_med_cookery_books
+(*Two Fifteenth-Century Cookery Books*, Harley 279 and 4016); non-medical prose — me_non_brut_chronicle (*The Brut*),
+me_non_gesta_romanorum, me_non_wyclif_sermons (Wyclif, sermons), me_non_alphabet_of_tales (*An Alphabet of Tales*);
+also me_astro_chaucer_astrolabe (Chaucer, *Treatise on the Astrolabe*).
