@@ -28,3 +28,11 @@ halves. Otherwise not supported. All numbers reported.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/merge_doubles_test.py`; report `output/merge_doubles_report.md`).
+- Merge A removes 287 of 35,064 words; merge B removes 1,630 (4.6%).
+- Distance to the nearest plain language (Italian, on both halves): half A 1.92 → 1.92, half B 1.96 → 1.96.
+  **0% change. Not supported.**
+- Merging the near-copies changes nothing else about how the text looks: letter predictability, word lengths and
+  vocabulary stay where they were. The side-by-side echoes are a layer on top; removing them does not uncover a more
+  language-like text underneath. The distinctive part of the Voynich lies in how its words are built, not in the echoes.
