@@ -28,3 +28,11 @@ same opening statistic for the herbal section, for scale.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/bath_guide_test.py`; report `output/bath_guide_report.md`). 87 bath entries.
+- First words alike: 0.0040 of entry pairs vs 0.0078 for random later words; p = 0.98. **Not supported** — entry
+  openings are, if anything, *more varied* than other words. The herbal section behaves the same way (0.0039 vs 0.0051).
+- Descriptive: nearly every bath entry opens with a word starting in *p* (pol, polshy, pchedar, psheoldy …), the
+  known paragraph-start habit of the script, but the words themselves differ. No single "it cures"-type word stands
+  out: the words in most entries (shedy 83%, ol 77%, chedy 70%, qokain 66%) are simply the commonest words of the
+  bath section.
