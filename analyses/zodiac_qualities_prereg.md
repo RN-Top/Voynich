@@ -34,3 +34,13 @@ tested, because where each wheel starts (degree 1) is unknown.
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/zodiac_qualities_test.py`; codes `output/zodiac_figure_codes.csv`, committed before
+computing). Coding was done by eye at sign level from the PDF images; the fold-out panels (Taurus dark, Gemini,
+Cancer) are small, so their shares are approximate.
+- Clothed share vs light degrees: r = −0.08, p = 0.83. Tub share vs light degrees: r = −0.17, p = 0.65.
+  **Not supported.**
+- What the coding shows instead: clothed figures and tubs occur **only on the first five zodiac pages** — Pisces
+  (tubs), both Aries pages and the Taurus light page (clothed and in tubs) — and nowhere from Taurus dark through
+  Sagittarius, where every figure is naked and free-standing. That is a break in the sequence of pages (a change of
+  style or painter partway through), not a pattern that follows the degree tables.
