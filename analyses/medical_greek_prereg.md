@@ -21,3 +21,10 @@ Descriptive: the English and Greek results pooled (medical minus non-medical, pe
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-18, results** (`analyses/medical_greek_test.py`; report `output/medical_greek_report.md`).
+- Greek: medical and non-medical texts are mixed together (4.93–5.19); the nearest is Plato. Non-medical minus
+  medical −0.04, exact p = 0.73. **Not supported.**
+- Pooled with Middle English (descriptive): p = 0.25. Across two languages, medical writing is not closer to the
+  Voynich's statistics than other prose.
+- Limit: no medieval Latin, Italian or German medical text in quantity was reachable from this workspace.
