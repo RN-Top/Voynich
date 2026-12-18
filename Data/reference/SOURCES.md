@@ -66,3 +66,12 @@ From the Latin Library mirror at github.com/cltk/lat_text_latin_library (lowerca
   (ambrose/hymns.txt), all of it (about 2,900 words)
 No collection of medieval healing charms was reachable from this workspace; psalms and hymns stand in as
 sung/recited texts.
+
+## Added 2026-12-17 (English)
+
+- oldenglish_metrical_charms.txt — the twelve Anglo-Saxon *Metrical Charms* (incl. the Nine Herbs Charm), one line per
+  verse line, from github.com/cltk/old_english_text_sacred_texts (json/). About 2,700 words: real medieval healing charms.
+- middleenglish_lanfrank_surgery.txt — Lanfrank's *Science of Cirurgie* (Middle English, c. 1400), first 30,000 words;
+- middleenglish_mandeville_travels.txt — *Mandeville's Travels*, Egerton version (Middle English), first 30,000 words;
+  both from github.com/cltk/middle_english_text_cmepv (Corpus of Middle English Prose and Verse).
+Lowercased, diacritics removed; þ, ð, æ, ȝ kept as letters.
