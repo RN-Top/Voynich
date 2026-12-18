@@ -31,3 +31,9 @@ wheel. A pass would say labels repeat by position; a fail does not rule out degr
 
 ---
 Amendments (dated, below this line only):
+
+**2026-12-17, results** (`analyses/zodiac_degrees_test.py`; report `output/zodiac_degrees_report.md`).
+- The count itself fits degrees: 30 labelled figures per sign (Gemini 29; Aries and Taurus 15 + 15 over two pages).
+- But the labels do not repeat by position: S = 19 vs 17.9 shuffled (max 22), p = 0.24. **Not supported.** Only 37
+  of 18,900 cross-sign label pairs share a rare chunk or are identical at all, so the labels are nearly all
+  different words: they are not a shared set of degree numbers or degree names, at least not in ZL3b's ring order.
