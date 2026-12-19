@@ -30,3 +30,16 @@ Currier language as the twin**, also not within ±1 leaf. One-sided p. **Support
 
 ## Also reported (leads only, no decision)
 The 15 closest twin pairs, their sections, and their word overlap; and how many twins cross sections.
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/picture_twins_test.py`. Report: `output/picture_twins_report.md`. 175 pages.
+
+Word overlap with picture twin 0.0896 vs chance 0.0871, p = 0.0505. **Decision: not supported** (just missed).
+
+Notes, no decision: the closest twins are all recipe pages (section S), which are nearly all text with small stars,
+so they look alike for a dull reason. 26 of 175 twins cross sections; the closest cross-section twins are
+f4r (herbal) ↔ f73v (zodiac) and f41r (herbal) ↔ f75r (bath). This is the third near miss linking pictures and
+words across the book (whole-system Holm 0.011, near-twin test 3 p 0.051, this p 0.0505): each alone fails the rule,
+and together they hint at a weak link that the picture measures are too crude to show.
