@@ -25,3 +25,25 @@ Null: each Y replaced by a random herbal page of the same language, not X and no
 One-sided: pairs look **more alike** than chance.
 
 Tests 1 and 2 Holm-corrected together. **Supported if Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/name_lead_test.py`. Report: `output/name_lead_report.md`.
+
+| Test | Observed | Chance | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Plant words recur elsewhere | 0.375 | 0.608 | 0.0002 | **yes** |
+| 2. Word → look-alike plant | 8.57 | 8.50 | 0.89 | no |
+
+**Decision: supported (test 1).** The first word of each herbal page recurs anywhere else in the book far less
+often than later paragraph openers on the same pages, of the same writing style and the same length
+(37.5% vs 60.8%). It holds in both styles (A 0.34, B 0.48, each below its matched openers' level).
+So the head word of each plant entry is a near one-off, as a plant's name would be.
+
+Test 2 failed: pages that share a plant's word don't look more alike. With the gallows dropped, many links come
+from very common short words (`aiin`, `ol`, `or`), which swamps any signal (959 pairs).
+
+Caution: the head of an entry could be special for another reason, e.g. extra flourishes added to the first word of
+a section. The control (other paragraph openers on the same pages) removes ordinary "first word of a paragraph"
+effects but not a possible "first word of an entry" habit. The name reading fits; it is not the only reading.
