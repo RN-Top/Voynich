@@ -22,3 +22,18 @@ Null: 10,000 random sets of 128 comparison words (seed 20261218), one-sided. Hol
 ## Known bias, stated up front
 The recipe pages are in Currier B and most herbal pages are in A; the comparison pool includes many B-section
 openers, so this bias works against the plant words. Reported as is.
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/names_in_recipes_test.py`. Report: `output/names_in_recipes_report.md`.
+
+| Test | Plant words in recipes | Comparison | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Exact word | 0.211 | 0.401 | 1.00 | no |
+| 2. Opening gallows dropped | 0.492 | 0.615 | 1.00 | no |
+
+**Decision: not supported.** Herbal opening words turn up in the recipes *less* often than other paragraph openers.
+Likely reasons, no decision: these words are unusually varied (Hildegard test lead) and mostly Currier A, while the
+recipes are Currier B, so rare A spellings have little chance to recur there (the bias stated up front).
+With the gallows dropped, most matches are very common recipe words (`aiin`, `ol`, `ar`, `chedy`), which says little.
