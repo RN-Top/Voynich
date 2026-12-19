@@ -55,3 +55,17 @@ Items found on the pharmacy pages (recorded before any lineup sheet existed):
 - Fold-out herbal pages: f90v1 is shown with Yale image 166 (the only f90v image). For f95v2 the image can't
   be chosen between Yale 171 and 172 without looking, so f95v2 is **removed** as a target for `chody`;
   that sheet keeps f5r as its one target (chance 1/4). This is the cautious choice.
+
+## First run: invalid (2026-12-18)
+The first lineup sheets showed the folio numbers written in the page corners (e.g. "19", "21", "11", "5").
+Since the target pages are named in this plan, the numbers gave targets away, so the lineups were not blind.
+Two pharmacy crops were also wrong (f89v2.12 cut off the drawing; f99v.3 too narrow). Claude had already looked
+at 7 sheets and seen several target pages, so **Claude can no longer be the judge.** No picks from the first run count.
+
+## Second run (changed before any second-run sheet was looked at)
+- Page corners are covered (top-right and bottom-right) so folio numbers can't be read.
+- The two crops are fixed (f89v2.12: y 660–1020, x 285–670; f99v.3: x 440–630).
+- New lineup seed 20261219.
+- **The judge is Erin Rae Toppe**, who hasn't seen the answer key or the target list's pictures in this
+  arrangement. She picks A–D for each of the 8 sheets; her picks are committed before the key is opened.
+  Everything else (scoring, p < 0.05) stays as planned.
