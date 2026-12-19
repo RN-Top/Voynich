@@ -93,3 +93,7 @@ tlg0057.tlg010), grc_med_hippocrates (Hippocrates, *On Joints*, tlg0627.tlg010),
 *Epidemics*, tlg0627.tlg006), grc_med_aretaeus (Aretaeus, *Causes and Signs of Chronic Diseases*, tlg0719.tlg002).
 Non-medical: grc_non_thucydides (tlg0003.tlg001), grc_non_xenophon (tlg0032.tlg007), grc_non_plato (tlg0059.tlg034),
 grc_non_plutarch (tlg0007.tlg112).
+
+**lingua_ignota_roth.tsv** — Hildegard of Bingen's *Lingua Ignota* glossary (1,010 words, with Latin and German
+glosses), after F. W. E. Roth's 1880 edition (refs are Roth's page,line). Taken from github.com/pannous/hieros,
+`dicts/GLOSSAE_HILDEGARDIS.tsv`. The plant section (trees and herbs) runs from 401,18 (*abies*) to 403,66.
