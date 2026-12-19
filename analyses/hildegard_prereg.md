@@ -33,3 +33,23 @@ Plant words vs 10,000 random sets of the same size drawn from the comparison wor
 ## Not tested
 Irish Ogham (20 letter names, too few and they are letter names, not plant words) and alchemical cover names
 (no fixed word list exists). Noted only.
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/hildegard_test.py`. Report: `output/hildegard_report.md`.
+
+**Positive control passed:** Hildegard's plant words share endings more than her other words (0.123 vs 0.088,
+p = 0.0013; top endings `-ia`, `-uz`, `-iz`). So the method can see a built plant vocabulary.
+
+| Voynich test | Plant words | Other openers | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Shared endings | 0.078 | 0.089 | 1.00 | no |
+| 2. Shared beginnings | 0.043 | 0.071 | 1.00 | no |
+
+**Decision: not supported.** The Voynich plant words were not built Hildegard's way, with shared category endings.
+
+Note, no decision: they go the other way. Herbal opening words are *more varied* than other paragraph openers,
+especially at the start (0.043 vs 0.071; as small as this in only about 2 of 10,000 random sets). Each plant page
+opens with an unusually distinct word, which is what you'd expect of separate names, not of a category-marked list.
+This was not the pre-registered direction, so it is a lead only.
