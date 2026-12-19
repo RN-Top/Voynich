@@ -18,3 +18,16 @@ Currier language and same length in signs (10,000 draws, seed 20261218). One-sid
 - **p < 0.05:** non-plant pages show the same habit → reading (b), a page-start habit, gains; the name reading weakens.
 - **p ≥ 0.05:** the habit is not general → the one-off head word is special to plant pages, which favours the name reading.
 Reported for description: the same numbers section by section.
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/page_start_control_test.py`. Report: `output/page_start_control_report.md`.
+
+Non-herbal page-first words recur 0.458 vs 0.484 for matched later openers, p = 0.36.
+**Decision: not general, which favours the name reading.** The strong one-off effect (0.375 vs 0.608) is found on
+plant pages, not across the book.
+
+Cautions, no decision: (1) fewer pages here (72 vs 120), so a smaller effect could be missed; (2) by section, the
+bath pages (B, 19 pages: 0.37 vs 0.57) and the text-only pages (T, 6 pages) lean the same way as the plant pages,
+while pharmacy (P) and astronomical (C) pages go the other way. The bath pages are worth a look of their own.
