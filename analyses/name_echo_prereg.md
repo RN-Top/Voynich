@@ -20,3 +20,20 @@ share recurring anywhere outside the own page. One-sided: page-first words recur
 (Only about 19 pages; only a strong effect can show.)
 
 Tests 1 and 2 Holm-corrected together. **Each supported if its Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/name_echo_test.py`. Report: `output/name_echo_report.md`.
+
+| Test | Observed | Matched | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Head word's stem echoed on own page | 0.142 | 0.210 | 0.99 | no |
+| 2. Bath page-first word recurs elsewhere | 0.368 (19 pages) | 0.483 | 0.33 | no |
+
+**Decision: neither supported.** The entry does not repeat its head word, even without the gallows; it repeats it
+*less* than other openers get repeated. The bath lead does not reach significance on 19 pages.
+
+Note, no decision: a name used only in the heading and not repeated in the body is normal in medieval herbals
+(Pseudo-Apuleius-type entries name the plant in the title and then say "this herb"). So test 1 failing does not rule
+out the name reading; it rules out the "heading mark + name repeated in the text" version of it.
