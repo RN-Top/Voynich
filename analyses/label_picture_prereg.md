@@ -44,3 +44,14 @@ p = exact chance of getting at least that many hits (Poisson-binomial). **Suppor
 Claude makes the picks and has seen herbal pages before; the herbal page names are hidden and the
 text is too small to read, but this is not as strong as an outside judge. Few items (at most 9),
 so only a strong effect can show.
+
+## Amendment before any lineup was made (2026-12-18)
+Items found on the pharmacy pages (recorded before any lineup sheet existed):
+- f99v.28 `chor`: **dropped.** The label sits between the 2nd and 3rd drawings of that row, and the row has
+  6 labels for 5 drawings, so it can't be tied to one drawing with confidence.
+- The other 8 were found. f99v.3 (`otor…chy`) and f100r.5 (`sar,char…daiindy`) are split around a drawing's
+  stem, which ties them to that drawing. The fold-out labels (f89r2, f89v2, f102v2) were placed by reading the
+  label and the ZL3b label order.
+- Fold-out herbal pages: f90v1 is shown with Yale image 166 (the only f90v image). For f95v2 the image can't
+  be chosen between Yale 171 and 172 without looking, so f95v2 is **removed** as a target for `chody`;
+  that sheet keeps f5r as its one target (chance 1/4). This is the cautious choice.
