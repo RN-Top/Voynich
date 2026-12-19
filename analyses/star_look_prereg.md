@@ -29,3 +29,19 @@ Tests 1 and 2 Holm-corrected together. **Supported if Holm p < 0.05.**
 
 ## Also reported (no decision)
 Each group's mean distance and which picture numbers its pages share most.
+
+---
+
+## Results (added after the run, 2026-12-18)
+Script: `analyses/star_look_test.py`. Report: `output/star_look_report.md`. 120 herbal pages.
+
+| Test | Within groups | Chance | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Same star label | 7.21 | 8.50 | 0.31 | no |
+| 2. Same star page | 7.75 | 8.49 | 0.31 | no |
+
+**Decision: not supported.**
+
+Notes, no decision: the `koa` (6.49) and `poc` (6.99) groups do look more alike than two typical herbal pages (8.41);
+the two-page `o@167…` group (f30v, f56r) looks very different (10.04) and pulls the average back toward chance.
+With only 8 pages the test can only catch a strong effect. A lead, not a result.
