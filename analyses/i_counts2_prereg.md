@@ -25,3 +25,11 @@ Null: 10,000 shuffles of target labels within each language, pooled into one sta
 One-sided: higher on target pages.
 
 Tests 1–3 Holm-corrected together. **Each supported if its Holm p < 0.05.**
+
+## Amendment before running (2026-12-19)
+Checked before any test was run: the zodiac (Z) and star/astronomical (A, C) pages have **no Currier language** (`$L`)
+in ZL3b, so tests 2–3 as written would have no target pages. Changed to:
+2. Zodiac pages (Z) vs **all other pages** (the A/B rule can't be applied; stated as a limitation).
+3. Star/astronomical pages (A and C) vs all other pages.
+Added at Erin's request: 4. **Bath pages** (B section) vs other Currier B pages, **excluding the recipe pages**.
+Same null method (10,000 label shuffles, one-sided higher); tests 1–4 Holm-corrected together.
