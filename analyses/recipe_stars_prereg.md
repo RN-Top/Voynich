@@ -37,3 +37,12 @@ f116v has no recipe paragraphs and is left out.
 enough of both. 10 pages kept (counts match), 13 dropped.
 Seen while coding: on most pages the stars simply **alternate** R, O, R, O down the page. So star colour is mostly a
 decorative rhythm, which makes a content link unlikely; the test is run as planned anyway.
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/recipe_stars_test.py`. Report: `output/recipe_stars_report.md`. 131 recipes on 10 pages.
+
+i-stroke share: red-marked stars 0.252, plain 0.248; p = 0.80. **Decision: not supported.**
+Recipe length is also the same (35 vs 34 words). Together with the R-O-R-O alternation seen while coding, the star colour
+looks like page decoration, not a mark of dose or kind.
