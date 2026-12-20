@@ -26,3 +26,17 @@ Statistic = number of pages that fit the rule. Null: 10,000 shuffles of the name
 ## Caution stated now
 Modern botanical names (Sherwood) often differ from medieval names, which weakens test 1; a pass on either list would
 need checking against medieval names and Touwaide's identifications before it means anything.
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/gallows_initial_test.py`. Report: `output/gallows_initial_report.md`.
+
+| Test | Pages | Fit | Chance | Holm p | Pass |
+|---|---|---|---|---|---|
+| 1. Sherwood's names | 99 | 16 | 12.4 | 0.25 | no |
+| 2. ELV / Petersen names | 23 | 5 | 3.2 | 0.25 | no |
+
+**Decision: not supported.** Both lists lean the right way (16 vs 12.4; 5 vs 3.2), but neither is near the bar.
+The three-of-five pattern on the agreed pages looks like chance. Can be re-run if Touwaide (or medieval names) gives
+a better list.
