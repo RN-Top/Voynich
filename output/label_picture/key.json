@@ -1,0 +1,110 @@
+{
+ "sheet1": {
+  "item": "f89r2.10",
+  "label": "shol",
+  "options": {
+   "A": "f28v",
+   "B": "f54r",
+   "C": "f11r",
+   "D": "f8r"
+  },
+  "targets": [
+   "f8r",
+   "f11r",
+   "f28v"
+  ]
+ },
+ "sheet2": {
+  "item": "f89r2.19",
+  "label": "cheody",
+  "options": {
+   "A": "f55v",
+   "B": "f41v",
+   "C": "f38v",
+   "D": "f10v"
+  },
+  "targets": [
+   "f41v"
+  ]
+ },
+ "sheet3": {
+  "item": "f89v2.12",
+  "label": "chody",
+  "options": {
+   "A": "f27v",
+   "B": "f2v",
+   "C": "f34v",
+   "D": "f5r"
+  },
+  "targets": [
+   "f5r"
+  ]
+ },
+ "sheet4": {
+  "item": "f99v.3",
+  "label": "chy",
+  "options": {
+   "A": "f6r",
+   "B": "f50v",
+   "C": "f37r",
+   "D": "f45r"
+  },
+  "targets": [
+   "f50v"
+  ]
+ },
+ "sheet5": {
+  "item": "f100r.5",
+  "label": "char",
+  "options": {
+   "A": "f34r",
+   "B": "f6v",
+   "C": "f36v",
+   "D": "f22v"
+  },
+  "targets": [
+   "f36v"
+  ]
+ },
+ "sheet6": {
+  "item": "f102v2.3",
+  "label": "oror",
+  "options": {
+   "A": "f26r",
+   "B": "f29v",
+   "C": "f35r",
+   "D": "f15v"
+  },
+  "targets": [
+   "f15v"
+  ]
+ },
+ "sheet7": {
+  "item": "f102v2.4",
+  "label": "chor",
+  "options": {
+   "A": "f21r",
+   "B": "f19r",
+   "C": "f41r",
+   "D": "f52v"
+  },
+  "targets": [
+   "f19r",
+   "f21r",
+   "f52v"
+  ]
+ },
+ "sheet8": {
+  "item": "f102v2.11",
+  "label": "cheor",
+  "options": {
+   "A": "f94r",
+   "B": "f49r",
+   "C": "f39r",
+   "D": "f90v1"
+  },
+  "targets": [
+   "f90v1"
+  ]
+ }
+}
