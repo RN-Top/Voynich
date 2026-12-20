@@ -20,3 +20,17 @@ Holm-corrected over the 5 doubles. **A double passes if its Holm p < 0.05.**
 ## Description only
 For any double that passes: where its words sit in a recipe line (start, middle, end), since *ana* comes after the
 ingredients and before the amount.
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/doubles_ana_test.py`. Report: `output/doubles_ana_report.md`.
+
+`ee` passes (Holm 0.001): 18.4% of words on the recipe pages vs 11.3% on other B pages. `ll` leans the same way
+(Holm 0.085); `oo`, `ss`, `dd` don't. **Decision: `ee` passes.**
+
+Cautions, no decision: `ee` is not one word but a piece of many common words (`qokeey`, `qokeedy`, `okeey`, `cheey`),
+86% of them mid-line. So like the i-strokes, it marks the recipe pages' own vocabulary rather than a single "equal
+parts" word. A true *ana* would be one short, frequent word sitting after a run of ingredient words; no such single word
+is shown here. Note the link to the near-twin test: its most common change was an added or dropped `e`
+(`qokedy` / `qokeedy`), and the `ee` forms are what the recipe pages favour.
