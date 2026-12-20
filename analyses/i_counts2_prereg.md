@@ -33,3 +33,19 @@ in ZL3b, so tests 2–3 as written would have no target pages. Changed to:
 3. Star/astronomical pages (A and C) vs all other pages.
 Added at Erin's request: 4. **Bath pages** (B section) vs other Currier B pages, **excluding the recipe pages**.
 Same null method (10,000 label shuffles, one-sided higher); tests 1–4 Holm-corrected together.
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/i_counts2_test.py`. Report: `output/i_counts2_report.md`.
+
+| Test | Observed | Comparison | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Same stroke count within a recipe | 0.602 | 0.618 | 1.00 | no |
+| 2. Zodiac pages vs all others | 0.135 | 0.179 | 1.00 | no |
+| 3. Star pages vs all others | 0.139 | 0.181 | 1.00 | no |
+| 4. Bath pages vs other B pages | 0.141 | 0.176 | 1.00 | no |
+
+**Decision: none supported.** The stroke count does not depend on the recipe, and the zodiac, star and bath pages
+have *fewer* i-stroke words than average. So the i-stroke words are a recipe-page feature, but they do not behave
+like amounts that change from recipe to recipe; a recipe-only word (or word ending) fits better than numbers.
