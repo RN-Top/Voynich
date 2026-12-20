@@ -97,3 +97,9 @@ grc_non_plutarch (tlg0007.tlg112).
 **lingua_ignota_roth.tsv** — Hildegard of Bingen's *Lingua Ignota* glossary (1,010 words, with Latin and German
 glosses), after F. W. E. Roth's 1880 edition (refs are Roth's page,line). Taken from github.com/pannous/hieros,
 `dicts/GLOSSAE_HILDEGARDIS.tsv`. The plant section (trees and herbs) runs from 401,18 (*abies*) to 403,66.
+
+**published_plant_ids.csv** — published plant identifications per folio. `sherwood`: Edith Sherwood's IDs as tabulated
+in the G. A. Sherman spreadsheet (julianbunn.org/Voynich/GA_Sherman_Voynich_Spreadsheet.htm; folios with two Sherwood
+rows, f87v and f94v, left out). `elv_petersen`: Ethel Voynich's genus list, with Petersen/O'Neill's name where ELV gave
+none (f16r hemp → kept as ELV "Aconitum"; f93r O'Neill's sunflower → Helianthus), from voynich.nu/extra/herb_oldid.html
+(as summarised by a web fetch, so a few entries may be incomplete). Fold-out panels mapped: f90r → f90r1, f95v → f95v1.
