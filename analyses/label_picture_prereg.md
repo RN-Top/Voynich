@@ -75,3 +75,14 @@ Erin Rae Toppe judged the second-run sheets: `output/label_picture/picks.json`.
 **Sheet 6 was not judged:** before judging, Erin learned (from a literature search in chat) that its label is `oror`,
 which Stephen Bax read as "juniper", so her pick there would not be blind. Sheet 6 is left out and the test is scored on
 the other 7 sheets with the same rule (exact Poisson-binomial p, supported if p < 0.05).
+
+---
+
+## Results (added after the key was opened, 2026-12-19)
+Script: `analyses/label_picture_test.py score`. Report: `output/label_picture_report.md`. Key: `output/label_picture/key.json`.
+
+Hits: 2 of 7; expected by chance 2.75; p = 0.87. **Decision: not supported.**
+Both hits were on sheets where 3 of the 4 plants were targets (`shol`, `chor`; chance 0.75 each). On the five sheets with a
+single target, none was picked. So, judged by eye, a pharmacy label does not point to a plant that looks like its drawing.
+Limits: only 7 sheets, one judge, and the pharmacy drawings are small parts (roots, leaves) set against whole plants.
+Sheet 6 (`oror` → f15v, Bax's "juniper") remains unjudged.
