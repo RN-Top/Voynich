@@ -20,3 +20,17 @@ i-stroke word (the m-word itself not counted, so `aim`-type words don't count tw
 Null: 10,000 shuffles of "ends in m-word" among lines on the same page. One-sided: higher before m-words.
 
 Tests 1–2 Holm-corrected together. **Each supported if its Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/line_end_units_test.py`. Report: `output/line_end_units_report.md`.
+
+| Test | Observed | Comparison | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Lines ending in an m-word: recipes vs other B | 0.233 | 0.142 | 0.0012 | **yes** |
+| 2. i-stroke word before a final m-word (recipes) | 0.290 | 0.257 | 0.17 | no |
+
+**Decision: test 1 supported, test 2 not.** Almost 1 recipe line in 4 ends in an m-word, against 1 in 7 on other B pages.
+But the word before it is not more often an i-stroke word, so the "amount + unit" pattern isn't shown.
+The recipe pages close their lines with m-words much more than other pages do; what the m-words mean stays open.
