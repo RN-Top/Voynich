@@ -96,6 +96,8 @@ def score():
     picks = json.loads((OUT / "picks.json").read_text())
     probs, hits, rows = [], 0, []
     for s, k in key.items():
+        if s not in picks:  # sheet not judged (see prereg)
+            continue
         p = len(k["targets"]) / 4
         chosen = k["options"][picks[s]]
         hit = chosen in k["targets"]

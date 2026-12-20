@@ -69,3 +69,9 @@ at 7 sheets and seen several target pages, so **Claude can no longer be the judg
 - **The judge is Erin Rae Toppe**, who hasn't seen the answer key or the target list's pictures in this
   arrangement. She picks A–D for each of the 8 sheets; her picks are committed before the key is opened.
   Everything else (scoring, p < 0.05) stays as planned.
+
+## Judge's picks, committed before the answer key is opened (2026-12-19)
+Erin Rae Toppe judged the second-run sheets: `output/label_picture/picks.json`.
+**Sheet 6 was not judged:** before judging, Erin learned (from a literature search in chat) that its label is `oror`,
+which Stephen Bax read as "juniper", so her pick there would not be blind. Sheet 6 is left out and the test is scored on
+the other 7 sheets with the same rule (exact Poisson-binomial p, supported if p < 0.05).
