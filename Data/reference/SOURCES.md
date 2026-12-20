@@ -103,3 +103,8 @@ in the G. A. Sherman spreadsheet (julianbunn.org/Voynich/GA_Sherman_Voynich_Spre
 rows, f87v and f94v, left out). `elv_petersen`: Ethel Voynich's genus list, with Petersen/O'Neill's name where ELV gave
 none (f16r hemp → kept as ELV "Aconitum"; f93r O'Neill's sunflower → Helianthus), from voynich.nu/extra/herb_oldid.html
 (as summarised by a web fetch, so a few entries may be incomplete). Fold-out panels mapped: f90r → f90r1, f95v → f95v1.
+
+**genus_medieval_use.csv** — main medieval medicinal use of each published genus, coded by Claude from general knowledge
+of medieval herbal tradition (Dioscorides / Macer type uses), **before** any text comparison: D digestive (purge, liver,
+stomach, worms), P pain/sleep/head/nerves, W wounds/skin, R cough/chest, U urinary/stones, J joints/swellings/bruises,
+F women's/childbirth, E eyes. Genera with no clear single medieval use, or not known in medieval Europe, are left out.
