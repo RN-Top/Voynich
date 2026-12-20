@@ -30,3 +30,10 @@ switched to **by eye**: Claude codes each star, top to bottom, as painted (P) or
 margin only, and commits the codes before joining them to any text. Claude knew each page's paragraph count
 (from ZL3b) when coding, which could nudge star counts; a page still drops if its count doesn't match.
 f116v has no recipe paragraphs and is left out.
+
+## Codes committed before joining to text (2026-12-19)
+`output/recipe_star_codes.csv`. Coding rule fixed while coding, before any join: **R** = any red paint on the star
+(red rays or a red centre dot), **O** = no red. Fully red stars are rare after f104r, so R/O is the only split with
+enough of both. 10 pages kept (counts match), 13 dropped.
+Seen while coding: on most pages the stars simply **alternate** R, O, R, O down the page. So star colour is mostly a
+decorative rhythm, which makes a content link unlikely; the test is run as planned anyway.
