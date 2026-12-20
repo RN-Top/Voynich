@@ -22,3 +22,12 @@ f30v, f37r, f52r, f56r; f90r1 and f90v1 are fold-outs and left out).
 Statistic: mean heavy share of star-linked pages minus mean of other herbal pages.
 Null: 10,000 shuffles of the star-linked label among herbal pages **of the same Currier language** (seed 20261219).
 **Two-sided** (no direction assumed). **Supported if p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/heavy_strokes_test.py`. Report: `output/heavy_strokes_report.md`.
+
+Heavy share: star-linked pages 0.549, other herbal pages 0.505; two-sided p = 0.40. **Decision: not supported.**
+Pages vary a lot (0.33 to 0.85), probably from photography, ink fading and later retouching (Stolfi), which this
+whole-page measure can't separate. A sharper version would trace each drawing's own strokes, by eye or in multispectral images.
