@@ -26,3 +26,20 @@ Similarity of first words = 1 − (edit distance in signs / longer word's length
 Null: 10,000 random sets of the same number of pairs of herbal pages with Sherwood IDs (seed 20261219). One-sided higher.
 
 Tests 1–2 Holm-corrected together. **Each supported if its Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/published_ids_test.py`. Report: `output/published_ids_report.md`.
+
+| Test | Observed | Chance | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Sherwood and ELV/Petersen agree on genus (28 pages) | 5 | 0.31 | 0.0002 | yes |
+| 2. Same-genus pages have similar first words (8 pairs) | 0.202 | 0.202 | 0.47 | no |
+
+**Decision: test 1 supported, test 2 not.**
+The two lists agree on 5 of 28 pages: f1v belladonna, f2r cornflower/centaury, f9v violet, f17v black bryony, f18r aster.
+That is far above chance, but (as stated up front) Sherwood may have known the older list, so it can be copying rather
+than two independent confirmations; the other 23 pages disagree. Pages Sherwood gives the same genus do not open with more
+similar words. So either her same-genus calls are wrong, or the first words are not plant names, or both; this test can't tell which.
+Agreed pages worth keeping as the best-supported names: f1v, f2r, f9v, f17v, f18r.
