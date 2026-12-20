@@ -22,3 +22,11 @@ Null: 10,000 shuffles of star type **within each page** (seed 20261219). **Two-s
 
 ## Also reported (no decision)
 Recipe length (words) by star type.
+
+## Amendment before any text was joined (2026-12-19)
+The automatic detector failed the eye check on f103r: its margin strip caught the first letters of the text, and its
+red threshold missed stars that are plainly red (28 blobs found for 18 stars). As with the plant-lean test, coding is
+switched to **by eye**: Claude codes each star, top to bottom, as painted (P) or plain (O) from images of the left
+margin only, and commits the codes before joining them to any text. Claude knew each page's paragraph count
+(from ZL3b) when coding, which could nudge star counts; a page still drops if its count doesn't match.
+f116v has no recipe paragraphs and is left out.
