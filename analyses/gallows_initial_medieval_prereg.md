@@ -16,3 +16,17 @@ case ignored. Same equivalences as before (cyanus→centaurea, violaceae→viola
 ## Test
 Same rule, statistic, null and exclusions as `gallows_initial_prereg.md` (five anchor pages left out; 10,000 shuffles,
 seed 20261219), run on the kept pages of each list. Holm over the two lists. **Each supported if Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/gallows_initial_medieval_test.py`. Report: `output/gallows_initial_medieval_report.md`.
+
+| Test | Pages kept | Fit | Chance | Holm p | Pass |
+|---|---|---|---|---|---|
+| 1. Sherwood (medieval-attested genera) | 44 | 4 | 3.8 | 0.57 | no |
+| 2. ELV / Petersen | 15 | 4 | 2.6 | 0.41 | no |
+
+**Decision: not supported.** With medieval-attested names only, the lean in Sherwood's list disappears (4 vs 3.8).
+The rule is dropped. (The filter is mechanical and lets through a few odd stems, e.g. "rhododendrons", "chrysanthemum";
+this does not change the outcome.)
