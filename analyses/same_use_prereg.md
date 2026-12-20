@@ -19,3 +19,12 @@ One-sided. **Supported if p < 0.05.**
 ## Limits stated now
 The use codes are Claude's, from general knowledge; Sherwood's IDs are uncertain (other lists agree on only 5 of 28).
 Both weaken the test. A pass would need checking with an expert's uses and names.
+
+---
+
+## Results (added after the run, 2026-12-19)
+Script: `analyses/same_use_test.py`. Report: `output/same_use_report.md`. 59 pages (A 46, B 13).
+
+Same-use pairs share 0.0868 of their words, different-use pairs 0.0829; p = 0.13. **Decision: not supported.**
+It leans the predicted way but is not near the bar. With uncertain names (Sherwood) and Claude's use codes, a real effect
+could be hidden; worth re-running with an expert's names and uses.
