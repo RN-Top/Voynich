@@ -108,3 +108,9 @@ none (f16r hemp → kept as ELV "Aconitum"; f93r O'Neill's sunflower → Heliant
 of medieval herbal tradition (Dioscorides / Macer type uses), **before** any text comparison: D digestive (purge, liver,
 stomach, worms), P pain/sleep/head/nerves, W wounds/skin, R cough/chest, U urinary/stones, J joints/swellings/bruises,
 F women's/childbirth, E eyes. Genera with no clear single medieval use, or not known in medieval Europe, are left out.
+
+**medieval_latin/** — 25 medieval Latin texts (medical, herbal, balneological, astrological and other prose/verse),
+copied from github.com/Bystroushaak/lets_crack_voynich (`data/period/latin_*.txt`), who took them mostly from the
+Corpus Corporum (mlat.uzh.ch). Their manifest, with each text's edition and source URL, is kept as
+`medieval_latin/MANIFEST_source.md`. Includes the Trotula (*De passionibus mulierum*, 12th c.) and Hieronymus of
+Viterbo's *De Viterbiensibus balneis* (c. 1352).
