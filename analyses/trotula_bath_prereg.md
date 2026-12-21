@@ -26,3 +26,18 @@ in practice rank 1 for both or rank 1 with the other p ≥ 0.08.
 ## Limit stated now
 The Voynich is not Latin, so these features compare writing habits (word length, repetition, letter entropy), not content.
 A pass would mean "the bath text's habits lean like a women's-medicine text's", not a translation.
+
+---
+
+## Results (added after the run, 2026-12-20)
+Script: `analyses/trotula_bath_test.py`. Report: `output/trotula_bath_report.md`.
+
+| Test | Rank | p | Holm p | Pass |
+|---|---|---|---|---|
+| 1. Trotula | 20 of 25 | 0.80 | 0.80 | no |
+| 2. Viterbo baths | **1 of 25** | 0.04 | 0.08 | no (just missed) |
+
+**Decision: neither supported.** The Trotula does not lean toward the bath text (rank 20). The one medieval treatise on
+baths, Hieronymus of Viterbo's *De balneis*, is the most bath-leaning of all 25 Latin texts, but after correcting for two
+tests (Holm 0.08) it misses. Lead only. Caution: the differences between Latin texts are small (bath-lean −13.6 to
+−14.5), because the Voynich is far from all of them; and the Viterbo text is short (4.8k words, one window).
