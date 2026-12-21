@@ -17,3 +17,11 @@ Pairs of plant pages in the same Currier language. Similarity = Jaccard of word 
 Statistic = mean similarity of red–red pairs minus mean similarity of red–not-red pairs.
 Null: 10,000 shuffles of the red label among pages within each language (seed 20261220). One-sided.
 **Supported if p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-20)
+Script: `analyses/red_plants_test.py`. Report: `output/red_plants_report.md`.
+118 plant pages, 49 with red paint (A 33, B 16). Word overlap red–red 0.0838 vs red–not-red 0.0836; p = 0.66.
+**Decision: not supported.** Red plant pages do not form a vocabulary group; red is used on about 4 in 10 plant pages,
+which looks like ordinary decoration (roots, flowers) rather than a marker for a special set of pages.
