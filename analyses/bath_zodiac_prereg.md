@@ -20,3 +20,12 @@ random samples of 3,000 words drawn from its pages (100 samples, averaged).
 Statistic = bath coverage minus comparison coverage. Null: 2,000 shuffles of which pages belong to which group
 (within the pair being compared; seed 20261220), each measured the same way (20 samples per shuffle).
 One-sided. Holm-corrected together. **Each supported if Holm p < 0.05.**
+
+---
+
+## Results (added after the run, 2026-12-20)
+Script: `analyses/bath_zodiac_test.py`. Report: `output/bath_zodiac_report.md`. 283 zodiac label word types.
+
+Coverage of zodiac labels by 3,000-word samples: bath 0.181, recipes 0.258, herbal B 0.255. Holm p = 1.00 for both.
+**Decision: not supported.** The bath text shares *fewer* words with the zodiac labels than the recipe or herbal B text
+does. The bath pages have their own narrow vocabulary (see the chant and near-twin tests), which is the likely reason.
