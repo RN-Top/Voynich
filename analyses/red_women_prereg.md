@@ -20,3 +20,11 @@ Null: 10,000 shuffles of the women/other label among pages (seed 20261220). One-
 ## Limit stated now
 Section style (e.g. tubs, backgrounds) could drive red share regardless of the women, so a pass would show "the
 women sections use more red", not that red means female.
+
+---
+
+## Run recorded as invalid (2026-12-20)
+Ran once (`output/red_women_report.md`, women pages 0.0001 vs others 0.0023, p 1.00), but the result does not count:
+(1) the red detector failed a check made right after: the red stars on f103r have saturation about 0.24–0.49, mostly
+below the 0.35 cut, so the recipe pages scored zero red; (2) Erin then clarified that the creator's "female" pages are
+**plant pages** with red ink, not the bath/zodiac pages. A new, separate plan follows for the plant pages.
