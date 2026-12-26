@@ -42,3 +42,17 @@ the text is music.
 
 ---
 ## Results
+
+**2026-12-26, results** (`analyses/ring_scale_test.py`; report `output/ring_scale_report.md`).
+
+| | Currier A | Currier B |
+|---|---|---|
+| Steps counted | 21,231 | 42,164 |
+| Ring order, mean step | 4.98 | 5.34 |
+| Random orders, mean step | 4.27 | 4.23 |
+| p (ring smoother than random) | 0.83 | 0.94 |
+| Holm | 1.00 | 1.00 |
+
+**Not supported.** The ring order gives *bigger* jumps than a typical random order in both A and B,
+so it does not act like a scale that follows how letters sit together in words. The reversed ring
+gives the same numbers, as it should.
