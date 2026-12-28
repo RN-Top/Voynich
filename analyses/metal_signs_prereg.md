@@ -47,3 +47,18 @@ not show they are metals.
 
 ---
 ## Results
+
+**2026-12-27, results** (`analyses/metal_signs_test.py`; report `output/metal_signs_report.md`).
+
+| | Group rate /1000 words | Herbal rate /1000 words | p | Holm |
+|---|---|---|---|---|
+| A: pharmacy (16 pages) vs herbal A (95) | 5.41 | 8.19 | 0.83 | 1.00 |
+| B: recipes (23 pages) vs herbal B (32) | 1.38 | 3.17 | 0.99 | 1.00 |
+
+**Not supported.** Rare signs are *less* common on pharmacy and recipe pages than on plant pages,
+in both A and B.
+
+Looking at the codes that repeat on recipe/pharmacy pages (description only): @132 and @133 are
+fancy forms of ch written inside `{c…h}` at the start of paragraphs (they also occur on herbal and
+star pages), and @175 is a variant of m at line ends, often marked as a possible m. None behaves like a
+stand-alone symbol for a substance.
