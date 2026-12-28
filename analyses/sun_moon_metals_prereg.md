@@ -54,3 +54,14 @@ frequency is the count on pages that are **neither recipe pages nor astronomical
 pages** (`$I` not in S, A, C, Z), the same for both sets. If no control of the same length (±1) exists in
 a bin, the length rule widens to ±2, ±3, then any length; such cases are listed in the report.
 Nothing else changes.
+
+**2026-12-27, results** (after the amendment; `analyses/sun_moon_metals_test.py`; report
+`output/sun_moon_metals_report.md`).
+
+- 78 sun/moon word types (57 sun, 22 moon). 56.4% of them appear on recipe pages.
+- Matched star-section control words: 53.7% on average (95th percentile 59.0%).
+- p = 0.28. **Not supported.**
+- Sun alone 56.1%, moon alone 59.1%: both about the same as ordinary star-section words.
+
+The sun and moon words that reach the recipes are mostly the book's everyday words (qokeey, daiin,
+shey, cheey). No rare sun or moon word is concentrated in the recipes.
