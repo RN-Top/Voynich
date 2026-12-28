@@ -35,3 +35,16 @@ Herbal B is small (32 pages), so many recipe words will miss it by chance.
 
 ---
 ## Results
+
+**2026-12-27, results** (`analyses/recipe_only_metals_test.py`; report `output/recipe_only_metals_report.md`).
+
+**Part 1 (Latin control): the method does not work.** 53 metal/mineral word types occur in
+Practica + Trotula; 88.7% of them never occur in Macer. But matched ordinary recipe words are missing
+from Macer 86.9% of the time (95th percentile 94.3%). p = 0.44. Almost every recipe word is "recipe-only"
+against a small verse herbal, so being recipe-only does not single out metals, even in Latin where we know
+the metals are there.
+
+**Part 2 (Voynich, description only):** 84 words have at least 5 uses on at least 3 recipe pages and none
+on herbal B. Because Part 1 failed, this list is **not** read as metals. Noted only as a description:
+many of the top words begin with **lk-** (lkaiin, lkain, lkar, lky, lkchedy, lkeeey, lkchey, lkl) or
+**qot-** (qotain, qoteey, qotey, qotam, qoteody).
