@@ -46,3 +46,11 @@ are tied to the recipes; it would not show they mean gold and silver.
 
 ---
 ## Results
+
+**Amendment, 2026-12-27, before any result was seen.** The first run stopped with an error: as
+written, control words were counted on their own lines while sun/moon words were not, so 26 rare
+sun/moon words had no possible match (the control pool had no words with count 0). Fix: the matching
+frequency is the count on pages that are **neither recipe pages nor astronomical/cosmological/zodiac
+pages** (`$I` not in S, A, C, Z), the same for both sets. If no control of the same length (±1) exists in
+a bin, the length rule widens to ±2, ±3, then any length; such cases are listed in the report.
+Nothing else changes.
